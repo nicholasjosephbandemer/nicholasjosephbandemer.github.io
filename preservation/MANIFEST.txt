@@ -1,0 +1,7 @@
+THE FREE ACADEMY — CONTENT MANIFEST
+Author: Nicholas Joseph Bandemer
+Edition: 2027-01-01
+Files: index.html, content/academy.json, README.md, .nojekyll
+Content: Five consolidated philosophy lessons (PHI-001 to PHI-005), semester I plan, course principles, vocabulary, discussion questions, assignments, quizzes.
+Editorial status: consolidated teaching edition; not a verbatim transcript of prior chat drafts.
+Preservation note: retain dated copies and checksums when making revisions.

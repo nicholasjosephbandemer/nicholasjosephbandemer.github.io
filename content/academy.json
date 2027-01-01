@@ -1,0 +1,637 @@
+{
+  "academy": "The Free Academy",
+  "author": "Nicholas Joseph Bandemer",
+  "lessons": [
+    {
+      "id": "PHI-001",
+      "title": "Introduction to Philosophy",
+      "date": "2026-12-31",
+      "status": "Reconstructed complete teaching edition",
+      "intro": "Philosophy begins when we stop treating our assumptions as invisible and start asking what we mean, why we believe it, and whether our reasons are strong enough to support the belief.",
+      "sections": [
+        [
+          "What is philosophy?",
+          "The word philosophy is commonly traced to the Greek philosophia: love of wisdom. Philosophy is not simply the collection of famous quotations or abstract puzzles. It is a disciplined practice of examining questions that matter: What is real? What can we know? What is right? What makes a life meaningful? How should people live together?"
+        ],
+        [
+          "The work of philosophical thinking",
+          "Philosophy asks us to clarify concepts, examine assumptions, evaluate reasons, consider objections, and revise conclusions when the evidence or argument requires it. A thoughtful person does not need to have an immediate answer to every question. Being able to identify what remains uncertain is itself intellectual progress."
+        ],
+        [
+          "Questions, claims, and reasons",
+          "A question opens an inquiry. A claim is a statement that can be considered or challenged. A reason explains why someone accepts a claim. An argument connects reasons to a conclusion. A strong argument is not made strong by confidence, popularity, or the status of the speaker; it is made strong by the quality of its reasoning."
+        ],
+        [
+          "Different ways of understanding",
+          "Human beings use empirical inquiry, logic, tradition, personal experience, religious reflection, art, and practical wisdom. These approaches do not all answer the same kinds of questions. Empirical methods are powerful for testable claims about the world; ethical reasoning examines what ought to be done; historical inquiry studies change and context; religious and philosophical reflection may address meaning, value, and ultimate questions. We should ask what kind of claim is being made before judging what kind of support it needs."
+        ],
+        [
+          "Intellectual humility",
+          "Humility is not pretending that every claim is equally credible. It is recognizing the limits of one's knowledge, being willing to give reasons, and allowing a good objection to change one's mind. Open-mindedness does not mean accepting everything; it means being willing to examine before deciding."
+        ]
+      ],
+      "vocab": [
+        [
+          "Philosophy",
+          "fih-LOSS-uh-fee",
+          "The disciplined examination of fundamental questions about reality, knowledge, value, and reason."
+        ],
+        [
+          "Wisdom",
+          "WIZ-dum",
+          "Sound judgment informed by knowledge, reflection, and experience."
+        ],
+        [
+          "Assumption",
+          "uh-SUMP-shun",
+          "A proposition accepted, often without explicit examination, as a starting point."
+        ],
+        [
+          "Premise",
+          "PREM-iss",
+          "A reason offered in support of a conclusion."
+        ],
+        [
+          "Conclusion",
+          "kun-KLOO-zhun",
+          "The claim an argument's premises are intended to support."
+        ],
+        [
+          "Epistemology",
+          "ih-piss-tuh-MOL-uh-jee",
+          "The philosophical study of knowledge and justified belief."
+        ],
+        [
+          "Ethics",
+          "ETH-iks",
+          "The philosophical study of right action, value, and how we ought to live."
+        ]
+      ],
+      "questions": [
+        "What is the difference between knowing a fact and understanding why it is true?",
+        "Can a belief be sincerely held and still be poorly justified?",
+        "Which kinds of questions require evidence, which require ethical reasoning, and which may require more than one approach?"
+      ],
+      "assignment": "Choose one belief you hold about human nature, society, or how to live. Write 250–400 words. State the belief clearly, explain why you hold it, identify one assumption beneath it, present the strongest reasonable objection you can think of, and explain whether the objection changes or strengthens your position.",
+      "quiz": [
+        [
+          "What does philosophy most directly mean?",
+          "Love of wisdom",
+          "Winning arguments",
+          "Memorizing quotations",
+          "Rejecting tradition",
+          0
+        ],
+        [
+          "What makes an argument strong?",
+          "The speaker's confidence",
+          "Its popularity",
+          "The quality of its reasons and their support for the conclusion",
+          "Its emotional intensity",
+          2
+        ],
+        [
+          "What is intellectual humility?",
+          "Never reaching a conclusion",
+          "Recognizing limits and being willing to revise",
+          "Treating every claim as equally true",
+          "Avoiding disagreement",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "PHI-002",
+      "title": "The Socratic Method: Learning How to Think",
+      "date": "2026-12-31",
+      "status": "Recovered lesson title and structure; teaching text consolidated",
+      "intro": "The Socratic method is a disciplined conversation built around questions. Its purpose is not to humiliate someone or score a point. It is to examine an idea carefully enough to discover what it means, what supports it, and where it may fail.",
+      "sections": [
+        [
+          "Origins and purpose",
+          "The method is associated with Socrates, the Athenian philosopher known through the writings of Plato and others. Rather than presenting a finished system, Socrates questioned people who believed they understood important matters such as justice, courage, virtue, and knowledge. His questions exposed unclear definitions and contradictions. The goal was examination, not performance."
+        ],
+        [
+          "Stage 1 — Clarify the claim",
+          "Begin by asking what the person means. Broad words such as fair, natural, successful, intelligent, or moral can conceal several different ideas. Ask for a definition or a concrete example before evaluating the claim."
+        ],
+        [
+          "Stage 2 — Examine assumptions",
+          "Ask what must be true for the claim to work. Which premises are being taken for granted? Are those assumptions supported, or are they simply familiar?"
+        ],
+        [
+          "Stage 3 — Request reasons and evidence",
+          "Ask why the person believes the claim. What observations, experiences, sources, or arguments support it? Distinguish evidence from repetition, confidence, and personal preference."
+        ],
+        [
+          "Stage 4 — Test with implications and counterexamples",
+          "Explore what follows if the claim is true. Would the person accept those consequences in other situations? Can a counterexample show that the definition or rule is too broad? A counterexample does not automatically disprove every version of a claim, but it can reveal that the claim needs refinement."
+        ],
+        [
+          "Stage 5 — Reconsider and refine",
+          "After testing the idea, revise the claim if necessary. A better answer may be narrower, more precise, or more qualified. It is acceptable to end with a more thoughtful question rather than a final certainty."
+        ],
+        [
+          "Questioning is not the same as arguing",
+          "A question can be used sincerely to understand, or manipulatively to trap someone. The difference lies in intention and conduct. Listen to the answer, represent it fairly, and be willing to apply the same scrutiny to your own beliefs."
+        ]
+      ],
+      "vocab": [
+        [
+          "Socratic",
+          "suh-KRAT-ik",
+          "Relating to the questioning approach associated with Socrates."
+        ],
+        [
+          "Dialectic",
+          "dye-uh-LEK-tik",
+          "Reasoned exchange in which positions are examined through dialogue."
+        ],
+        [
+          "Assumption",
+          "uh-SUMP-shun",
+          "An idea accepted as a starting point, sometimes without examination."
+        ],
+        [
+          "Contradiction",
+          "kon-truh-DIK-shun",
+          "A conflict between claims that cannot all be true in the same sense and at the same time."
+        ],
+        [
+          "Counterexample",
+          "KOWN-ter-ig-ZAM-pul",
+          "An example that challenges a general claim or rule."
+        ],
+        [
+          "Definition",
+          "def-uh-NISH-un",
+          "A statement explaining the meaning or boundaries of a term."
+        ]
+      ],
+      "questions": [
+        "When does questioning become genuine inquiry, and when does it become a tactic for embarrassing someone?",
+        "What belief of yours becomes more precise when you try to define its key terms?",
+        "Can you think of a counterexample that improves a claim rather than simply dismissing it?"
+      ],
+      "assignment": "Choose a statement you hear often, such as “people are naturally selfish,” “success means being wealthy,” or “everyone deserves equal treatment.” Work through the five stages: clarify it, identify assumptions, request reasons, test implications with a counterexample, and write a more precise version. Then apply one of your questions to your own original belief.",
+      "quiz": [
+        [
+          "What is the first step in examining a broad claim?",
+          "Attack it",
+          "Clarify what it means",
+          "Find a famous quotation",
+          "Assume it is false",
+          1
+        ],
+        [
+          "What does a counterexample do?",
+          "Automatically settles every debate",
+          "Challenges a general claim with a relevant case",
+          "Proves the speaker is dishonest",
+          "Replaces all evidence",
+          1
+        ],
+        [
+          "What distinguishes inquiry from a verbal trap?",
+          "The use of difficult words",
+          "Speaking more loudly",
+          "A sincere willingness to understand and examine both sides",
+          "Never disagreeing",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "PHI-003",
+      "title": "Logic and the Structure of Arguments",
+      "date": "2026-12-31",
+      "status": "Recovered lesson title and core topics; teaching text consolidated",
+      "intro": "Logic helps us examine whether reasons actually support the conclusions drawn from them. It does not guarantee that premises are true, but it gives us tools for identifying how an argument is built and whether its reasoning holds together.",
+      "sections": [
+        [
+          "The anatomy of an argument",
+          "An argument is a set of statements in which one or more premises are offered in support of a conclusion. Example: “All humans are mortal. Socrates is human. Therefore, Socrates is mortal.” The first two statements are premises; the final statement is the conclusion."
+        ],
+        [
+          "Deductive reasoning",
+          "A deductive argument aims to make its conclusion follow necessarily from its premises. If the form is valid and the premises are true, the conclusion must be true. Deduction is especially useful when a conclusion is meant to follow strictly from established statements."
+        ],
+        [
+          "Inductive reasoning",
+          "An inductive argument uses observations or examples to support a conclusion that is probable rather than guaranteed. Repeated observations may support a general pattern, but new evidence can change the conclusion. Strong induction depends on relevant, sufficient, and representative evidence."
+        ],
+        [
+          "Validity and soundness",
+          "Validity concerns the structure of a deductive argument: if its premises were true, would the conclusion have to be true? Soundness requires both a valid structure and true premises. An argument can be valid in form while relying on a false premise."
+        ],
+        [
+          "Strength and careful reasoning",
+          "For inductive arguments, we usually discuss strength rather than deductive validity. Ask whether the evidence is sufficient, whether the sample is representative, whether alternative explanations have been considered, and whether the conclusion overreaches."
+        ],
+        [
+          "A practical example",
+          "Claim: “Three people from this town were rude to me, so everyone from this town is rude.” The observations may be genuine, but the sample is far too small to justify the broad conclusion. The logical problem is not that the experience is unreal; it is that the conclusion extends beyond what the evidence supports."
+        ]
+      ],
+      "vocab": [
+        [
+          "Logic",
+          "LOJ-ik",
+          "The systematic study of reasoning and argument."
+        ],
+        [
+          "Premise",
+          "PREM-iss",
+          "A statement offered as a reason for a conclusion."
+        ],
+        [
+          "Deductive",
+          "dih-DUK-tiv",
+          "Reasoning intended to make the conclusion follow necessarily from premises."
+        ],
+        [
+          "Inductive",
+          "in-DUK-tiv",
+          "Reasoning that supports a probable conclusion from observations or examples."
+        ],
+        [
+          "Validity",
+          "vuh-LID-ih-tee",
+          "A property of deductive argument structure in which true premises cannot lead to a false conclusion."
+        ],
+        [
+          "Soundness",
+          "SOWND-niss",
+          "The quality of a deductive argument that is valid and has true premises."
+        ],
+        [
+          "Inference",
+          "IN-fer-ens",
+          "A conclusion drawn from information or reasons."
+        ],
+        [
+          "Fallacy",
+          "FAL-uh-see",
+          "A pattern of faulty reasoning that weakens an argument."
+        ]
+      ],
+      "questions": [
+        "Can an argument have a valid structure but a false conclusion because one premise is false?",
+        "What makes a sample representative?",
+        "Why is it important to separate the truth of an experience from the strength of a general conclusion?"
+      ],
+      "assignment": "Write two short arguments about an everyday subject. First, create a deductive argument with two premises and a conclusion. Second, create an inductive argument using observations. Label the premises and conclusion, then assess whether the deductive argument is valid and whether the inductive evidence is sufficient and representative.",
+      "quiz": [
+        [
+          "What is a premise?",
+          "The final opinion only",
+          "A statement offered in support of a conclusion",
+          "A personal insult",
+          "A question with no answer",
+          1
+        ],
+        [
+          "A sound deductive argument is…",
+          "Popular and confident",
+          "Valid and built on true premises",
+          "Always short",
+          "Based only on personal experience",
+          1
+        ],
+        [
+          "Inductive reasoning generally supports…",
+          "A conclusion with probability, not absolute necessity",
+          "A conclusion guaranteed by form",
+          "A conclusion without evidence",
+          "Only mathematical truths",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "PHI-004",
+      "title": "Common Logical Fallacies: When Reasoning Goes Wrong",
+      "date": "2026-12-31",
+      "status": "Recovered lesson title and topic structure; teaching text consolidated",
+      "intro": "A logical fallacy is a recurring error in reasoning. Learning to recognize fallacies is not a license to dismiss people with labels. It is a way to inspect arguments, including our own, and explain precisely where the reasoning becomes unreliable.",
+      "sections": [
+        [
+          "1. Ad hominem",
+          "ad HAH-mih-nem — “to the person.” Instead of addressing an argument, someone attacks the character, identity, or circumstances of the person making it. Example: “Your point about education is wrong because you never went to college.” A speaker's background may sometimes be relevant to credibility, but it does not by itself settle whether the argument is sound."
+        ],
+        [
+          "2. Straw man",
+          "A person distorts an opponent's position into a weaker or more extreme version, then attacks that substitute. Example: “You want fewer restrictions, so you must want no rules at all.” A fair response addresses the strongest accurate version of the original position."
+        ],
+        [
+          "3. False dilemma",
+          "A situation is presented as having only two options when more possibilities exist. Example: “Either you agree with me completely or you are against progress.” Real choices may include partial agreement, alternative solutions, or uncertainty."
+        ],
+        [
+          "4. Hasty generalization",
+          "A broad conclusion is drawn from too few or unrepresentative examples. Example: “I met two dishonest people from that profession, so everyone in it is dishonest.” Experiences matter, but the sample must support the scope of the conclusion."
+        ],
+        [
+          "5. Appeal to authority",
+          "A claim is treated as true merely because an authority or famous person said it. Expertise is relevant evidence when the person has appropriate knowledge, but authority is not infallible and must be considered alongside evidence and reasoning."
+        ],
+        [
+          "6. Bandwagon appeal",
+          "A claim is treated as true or right because many people believe or do it. Popularity can explain a belief's influence; it does not independently establish its truth."
+        ],
+        [
+          "7. Slippery slope",
+          "A modest first step is claimed to lead inevitably to extreme consequences without adequate evidence for the chain of events. Consequences should be examined, but each link in the predicted sequence needs support."
+        ],
+        [
+          "Using fallacy labels responsibly",
+          "Do not use a fallacy name as a substitute for explanation. Identify the exact claim, show the reasoning error, and allow for the possibility that the argument can be repaired. A person can make a fallacious argument without being unintelligent or malicious."
+        ]
+      ],
+      "vocab": [
+        [
+          "Fallacy",
+          "FAL-uh-see",
+          "A pattern of faulty reasoning."
+        ],
+        [
+          "Ad hominem",
+          "ad HAH-mih-nem",
+          "Attacking the person instead of addressing the argument."
+        ],
+        [
+          "Straw man",
+          "STRAW man",
+          "Misrepresenting a position to make it easier to attack."
+        ],
+        [
+          "False dilemma",
+          "FAWLS dye-LEM-uh",
+          "Presenting too few options as if they were the only possibilities."
+        ],
+        [
+          "Generalization",
+          "jen-er-uh-luh-ZAY-shun",
+          "A broad claim made from particular cases."
+        ],
+        [
+          "Authority",
+          "uh-THOR-uh-tee",
+          "A source of expertise or recognized standing; relevant but not automatically conclusive."
+        ],
+        [
+          "Bandwagon",
+          "BAND-wag-un",
+          "Treating popularity as proof."
+        ],
+        [
+          "Slippery slope",
+          "SLIP-er-ee slohp",
+          "Claiming one step will trigger a chain of outcomes without sufficient support."
+        ]
+      ],
+      "questions": [
+        "Which fallacy do you notice most often in public discussion?",
+        "Have you ever used one without realizing it?",
+        "How can you point out faulty reasoning without humiliating the person who made the argument?"
+      ],
+      "assignment": "Find three examples of arguments from everyday life, media, or public discussion. For each, quote or accurately summarize the claim, identify a possible fallacy, explain the specific reasoning problem, and offer a fairer or stronger version. Avoid diagnosing the speaker's character or motives.",
+      "quiz": [
+        [
+          "What is an ad hominem?",
+          "A careful definition",
+          "An attack on the person instead of the argument",
+          "A strong inductive sample",
+          "A valid syllogism",
+          1
+        ],
+        [
+          "What is a false dilemma?",
+          "Considering several alternatives",
+          "Treating popularity as evidence",
+          "Presenting two options as the only options when more exist",
+          "Changing a conclusion after new evidence",
+          2
+        ],
+        [
+          "Why should fallacy labels be used carefully?",
+          "They are never useful",
+          "They can replace explanation and become personal attacks",
+          "They prove intent",
+          "They make evidence unnecessary",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "PHI-005",
+      "title": "The Nature of Knowledge: What Does It Actually Mean to Know Something?",
+      "date": "2026-12-31",
+      "status": "Recovered title; complete teaching edition prepared for this publication",
+      "intro": "We often say “I know” when we mean “I believe,” “I heard,” “I remember,” or “I am confident.” Epistemology asks what knowledge is, how beliefs become justified, what evidence can establish, and where the limits of certainty lie.",
+      "sections": [
+        [
+          "Belief, truth, and justification",
+          "A traditional starting point describes knowledge as justified true belief: a person believes a proposition, the proposition is true, and the person has adequate justification. This model is influential, but philosophers have challenged whether these three conditions are always sufficient. The lesson is not to memorize a slogan; it is to examine what each condition contributes."
+        ],
+        [
+          "Belief",
+          "To believe a proposition is to take it to be true. Belief can be strong or weak, reflective or habitual. Sincerity tells us that someone genuinely holds a belief; it does not establish that the belief is true."
+        ],
+        [
+          "Truth",
+          "A proposition's truth is not created simply by confidence, popularity, or desire. People can disagree about what is true, and our methods of finding out can be imperfect. Distinguish the truth of a claim from our access to it."
+        ],
+        [
+          "Justification and evidence",
+          "Justification concerns the reasons that make a belief reasonable to hold. Evidence may include observation, reliable testimony, records, experiments, and valid reasoning. What counts as adequate support depends partly on the kind of claim being made."
+        ],
+        [
+          "Certainty and fallibility",
+          "Being justified does not always mean being incapable of error. Human knowledge is often fallible: we can have good reasons and still discover that we were mistaken. A responsible thinker calibrates confidence to the strength of the evidence."
+        ],
+        [
+          "Testimony and trust",
+          "Much of what we know comes from other people. Testimony is unavoidable in complex societies, but trust should be thoughtful: consider expertise, track record, incentives, corroboration, and whether independent sources support the claim."
+        ],
+        [
+          "Knowing, understanding, and explaining",
+          "Knowing that a proposition is true differs from understanding why it is true or how it connects to other ideas. Explanation reveals relationships, mechanisms, and context. A person may recall a fact without understanding it deeply."
+        ]
+      ],
+      "vocab": [
+        [
+          "Epistemology",
+          "ih-piss-tuh-MOL-uh-jee",
+          "The philosophical study of knowledge, belief, and justification."
+        ],
+        [
+          "Proposition",
+          "prop-uh-ZISH-un",
+          "A statement that can be true or false."
+        ],
+        [
+          "Justification",
+          "juss-tuh-fih-KAY-shun",
+          "Reasons or support that make a belief reasonable to hold."
+        ],
+        [
+          "Evidence",
+          "EV-ih-dens",
+          "Information that supports or challenges a claim."
+        ],
+        [
+          "Fallibilism",
+          "FAL-uh-bil-iz-um",
+          "The view that a belief may be justified yet still mistaken."
+        ],
+        [
+          "Testimony",
+          "TESS-tuh-moh-nee",
+          "Information communicated by another person as a report or assertion."
+        ],
+        [
+          "Corroboration",
+          "kuh-ROB-uh-RAY-shun",
+          "Independent support that strengthens a report or claim."
+        ],
+        [
+          "Certainty",
+          "SUR-tun-tee",
+          "A state of complete confidence; distinguish psychological certainty from conclusive justification."
+        ]
+      ],
+      "questions": [
+        "Can you be justified in believing something that later turns out to be false?",
+        "When should testimony be trusted, and what makes a source reliable?",
+        "What is the difference between knowing a fact and understanding its explanation?"
+      ],
+      "assignment": "Choose a claim you currently believe. Identify whether it is a factual, historical, scientific, ethical, or personal claim. State what would count as evidence, list the actual reasons you have, assess the reliability of those reasons, and describe what new information could make you revise your belief. Finish by distinguishing what you know, what you reasonably believe, and what remains uncertain.",
+      "quiz": [
+        [
+          "What is epistemology?",
+          "The study of beauty",
+          "The study of knowledge and justification",
+          "The study of political systems",
+          "The study of language sounds",
+          1
+        ],
+        [
+          "Does sincere belief guarantee truth?",
+          "Yes",
+          "Only if many people agree",
+          "No",
+          "Only when spoken confidently",
+          2
+        ],
+        [
+          "What does fallibilism recognize?",
+          "All beliefs are equally weak",
+          "Good reasons can still lead to mistaken beliefs",
+          "Evidence is unnecessary",
+          "Certainty is always impossible",
+          1
+        ]
+      ]
+    }
+  ],
+  "semester": {
+    "title": "Semester I — Foundations of Human Thought",
+    "principle": "The Academy treats philosophy as an ongoing practice of inquiry and integration, not as a superior replacement for other disciplines. Empirical, historical, religious, psychological, scientific, traditional, practical, and philosophical approaches are examined according to the questions they can responsibly answer.",
+    "structure": "Six courses, twelve units, and thirty-five core lessons. Lessons are paced deliberately, with room for reading, discussion, assignments, review, and reflection. The course map is a study plan, not a claim that every lesson has already been delivered.",
+    "courses": [
+      [
+        "PHI",
+        "Philosophy",
+        "10 lessons",
+        "Questions, concepts, argument, knowledge, ethics, and the examined life.",
+        "PHI-001 Introduction to Philosophy; PHI-002 The Socratic Method: Learning How to Think; PHI-003 Logic and the Structure of Arguments; PHI-004 Common Logical Fallacies: When Reasoning Goes Wrong; PHI-005 The Nature of Knowledge: What Does It Actually Mean to Know Something?; PHI-006 onward: inquiry into reality, ethics, political philosophy, meaning, and the examined life."
+      ],
+      [
+        "HIS",
+        "History",
+        "5 lessons",
+        "Historical thinking, evidence, chronology, causation, civilizations, and interpretation.",
+        "Historical method; primary and secondary sources; chronology and causation; societies and institutions; interpreting the past responsibly."
+      ],
+      [
+        "REL",
+        "Religious Studies",
+        "5 lessons",
+        "Ancient religions, Abrahamic traditions, sacred texts in historical context, comparative religion, and religion's influence on societies.",
+        "Distinguish historical evidence, theological belief, and philosophical argument; study traditions respectfully without prescribing belief."
+      ],
+      [
+        "PSY",
+        "Psychology",
+        "5 lessons",
+        "Human behavior, cognition, emotion, development, social influence, and the limits of everyday intuition.",
+        "Study psychological claims with attention to evidence, methods, context, and ethical responsibility."
+      ],
+      [
+        "ATH",
+        "Atlas of Human Thought",
+        "5 lessons",
+        "Conventional, rational, traditional, and philosophical ways of thinking and understanding.",
+        "Compare what each approach can illuminate, what human needs it can serve, its strengths and limitations, and where approaches interact or conflict."
+      ],
+      [
+        "SCI",
+        "Science",
+        "5 lessons",
+        "Scientific inquiry, observation, hypotheses, evidence, models, uncertainty, and the relationship between science and society.",
+        "Understand how scientific knowledge is developed, tested, revised, communicated, and distinguished from non-empirical questions."
+      ]
+    ],
+    "units": [
+      [
+        "Unit 1 — Learning to inquire",
+        "What is a question? What makes a claim? How do we distinguish curiosity from assumption?"
+      ],
+      [
+        "Unit 2 — Reasoning and evidence",
+        "How arguments are structured; how evidence supports or weakens conclusions."
+      ],
+      [
+        "Unit 3 — The human record",
+        "How historians reconstruct the past and how societies shape institutions and ideas."
+      ],
+      [
+        "Unit 4 — Religion in human history",
+        "Religious traditions, sacred texts, belief, ritual, and historical context."
+      ],
+      [
+        "Unit 5 — The human mind",
+        "Cognition, emotion, development, behavior, and social influence."
+      ],
+      [
+        "Unit 6 — Ways of knowing",
+        "Empirical, rational, conventional, traditional, practical, artistic, religious, and philosophical approaches."
+      ],
+      [
+        "Unit 7 — Science and explanation",
+        "Methods, models, testing, revision, and responsible communication."
+      ],
+      [
+        "Unit 8 — Ethics and coexistence",
+        "Moral reasoning, disagreement, pluralism, responsibility, and shared life."
+      ],
+      [
+        "Unit 9 — Power, culture, and institutions",
+        "How authority, class, culture, and institutions shape human experience."
+      ],
+      [
+        "Unit 10 — Meaning and the examined life",
+        "Purpose, mortality, flourishing, identity, and the good life."
+      ],
+      [
+        "Unit 11 — Integration and critique",
+        "Bring disciplines into conversation; identify category errors and unsupported conclusions."
+      ],
+      [
+        "Unit 12 — Final synthesis",
+        "A culminating project that combines research, argument, reflection, and intellectual humility."
+      ]
+    ]
+  }
+}
