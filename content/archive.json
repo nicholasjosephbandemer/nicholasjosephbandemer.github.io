@@ -1,0 +1,485 @@
+{
+  "archive": "The Human Archive",
+  "schema_version": "1.0",
+  "author": "Author name to be added",
+  "visibility": "public",
+  "notice": "This is an initial catalogue, not a claim that every recovered work has been fully transcribed. Records marked conversation summary or image text recovered contain descriptions, not reconstructed full essays.",
+  "entries": [
+    {
+      "id": "2026-05-26-sheep-script-argument",
+      "date": "2026-05-26",
+      "title": "The Sheep, the Script, and the Argument",
+      "collection": "Facebook writing",
+      "topics": [
+        "independent thought",
+        "disagreement",
+        "groupthink"
+      ],
+      "status": "conversation summary",
+      "description": "A post concept about scripted reactions, hostility in disagreement, staying calm, and protecting one's peace.",
+      "text": null
+    },
+    {
+      "id": "2026-05-26-different-profile-same-programming",
+      "date": "2026-05-26",
+      "title": "Different Profile Picture. Same Programming.",
+      "collection": "Facebook writing",
+      "topics": [
+        "independent thought",
+        "groupthink"
+      ],
+      "status": "assistant-developed variation",
+      "description": "A related version exploring inherited opinions, repeated arguments, and examining ideas independently.",
+      "text": null
+    },
+    {
+      "id": "2026-07-07-respecting-differences",
+      "date": "2026-07-07",
+      "title": "Respecting Differences in What People Enjoy",
+      "collection": "Facebook writing",
+      "topics": [
+        "respect",
+        "preferences",
+        "humanity"
+      ],
+      "status": "conversation summary",
+      "description": "A post about allowing different preferences without name-calling, judgment, or hostility.",
+      "text": null
+    },
+    {
+      "id": "2026-07-20-mask-morality-hate",
+      "date": "2026-07-20",
+      "title": "A Mask of Morality and Hate",
+      "collection": "Facebook writing",
+      "topics": [
+        "morality",
+        "hypocrisy",
+        "compassion"
+      ],
+      "status": "image text recovered",
+      "description": "A poster contrasting proclaimed tolerance with dehumanization, shaming, bullying, and cruelty.",
+      "text": null
+    },
+    {
+      "id": "2026-07-20-mask-tribalism-division",
+      "date": "2026-07-20",
+      "title": "The Mask of Tribalism and Division",
+      "collection": "Facebook writing",
+      "topics": [
+        "tribalism",
+        "division",
+        "open-mindedness"
+      ],
+      "status": "image text recovered",
+      "description": "A poster contrasting curiosity, dialogue, humility, and unity with groupthink and division.",
+      "text": null
+    },
+    {
+      "id": "2026-07-25-peace-life-choice",
+      "date": "2026-07-25",
+      "title": "Your Peace, Your Life, Your Choice",
+      "collection": "Facebook writing",
+      "topics": [
+        "boundaries",
+        "respect",
+        "social media"
+      ],
+      "status": "image text recovered",
+      "description": "A post about not living to please everyone, accepting disagreement, and choosing peace over hostility.",
+      "text": null
+    },
+    {
+      "id": "2026-08-01-power-purpose",
+      "date": "2026-08-01",
+      "title": "Power to Purpose: A Path Forward",
+      "collection": "Facebook writing",
+      "topics": [
+        "values",
+        "service",
+        "legacy"
+      ],
+      "status": "image text recovered",
+      "description": "A contrast between status and ego versus kindness, humility, service, and love.",
+      "text": null
+    },
+    {
+      "id": "2026-09-03-different-not-lesser",
+      "date": "2026-09-03",
+      "title": "Different, Not Lesser: Choosing Unity",
+      "collection": "Facebook writing",
+      "topics": [
+        "unity",
+        "difference",
+        "respect"
+      ],
+      "status": "image text recovered",
+      "description": "A post about different paths, shared humanity, and disagreeing without disrespect.",
+      "text": null
+    },
+    {
+      "id": "2026-09-03-perspectives-humanity",
+      "date": "2026-09-03",
+      "title": "Different Perspectives, One Shared Humanity",
+      "collection": "Facebook writing",
+      "topics": [
+        "subjectivity",
+        "empathy",
+        "disagreement"
+      ],
+      "status": "image text recovered",
+      "description": "A longer reflection on preference versus ego, humility, wisdom, and disagreement without cruelty.",
+      "text": null
+    },
+    {
+      "id": "2026-09-15-ignorant-dumbass-egomaniac",
+      "date": "2026-09-15",
+      "title": "What the Hell Is an ‘Ignorant Dumbass Egomaniac’?",
+      "collection": "Facebook writing",
+      "topics": [
+        "facts",
+        "humility",
+        "ego"
+      ],
+      "status": "image text recovered",
+      "description": "A black-and-white text poster about rejecting facts, humility, communication, and shared reality.",
+      "text": null
+    },
+    {
+      "id": "2026-10-29-judgment-crew-creative-joy",
+      "date": "2026-10-29",
+      "title": "Judgment Crew vs Creative Joy",
+      "collection": "Facebook writing",
+      "topics": [
+        "creativity",
+        "AI",
+        "judgment"
+      ],
+      "status": "image text recovered",
+      "description": "A satirical poster about gatekeeping creativity and allowing people to enjoy harmless creative tools.",
+      "text": null
+    },
+    {
+      "id": "2026-12-04-education-ego-humility",
+      "date": "2026-12-04",
+      "title": "Education, Ego, and Humility",
+      "collection": "Facebook writing",
+      "topics": [
+        "education",
+        "ego",
+        "humility"
+      ],
+      "status": "conversation summary",
+      "description": "An essay about education, humility, and the mistake of looking down on people with different educational backgrounds.",
+      "text": null
+    },
+    {
+      "id": "2026-12-04-lifting-others",
+      "date": "2026-12-04",
+      "title": "Lifting Others Up Instead of Pushing Them Down",
+      "collection": "Facebook writing",
+      "topics": [
+        "compassion",
+        "inequality",
+        "humanity"
+      ],
+      "status": "conversation summary",
+      "description": "A swimming metaphor about different abilities and starting points, and choosing to help rather than humiliate.",
+      "text": null
+    },
+    {
+      "id": "2026-12-04-heaven-hell-we-built",
+      "date": "2026-12-04",
+      "title": "The Heaven and Hell We Built Ourselves",
+      "collection": "Facebook writing",
+      "topics": [
+        "class",
+        "society",
+        "inequality"
+      ],
+      "status": "conversation summary",
+      "description": "A non-ideological reflection on social hierarchy as a human-made heaven-and-hell structure.",
+      "text": null
+    },
+    {
+      "id": "2026-12-27-ideology-ai-tradition",
+      "date": "2026-12-27",
+      "title": "Ideology, AI, Tradition, Politics, and Independent Thought",
+      "collection": "Facebook writing",
+      "topics": [
+        "ideology",
+        "AI",
+        "politics",
+        "independent thought"
+      ],
+      "status": "conversation summary",
+      "description": "A long-form essay spanning ideology, tradition, democracy, tribalism, art, profit, and independent thought.",
+      "text": null
+    },
+    {
+      "id": "2026-12-30-dislike-disappear",
+      "date": "2026-12-30",
+      "title": "The Difference Between Disliking Something and Wanting It to Disappear",
+      "collection": "Facebook writing",
+      "topics": [
+        "preferences",
+        "tolerance",
+        "respect"
+      ],
+      "status": "conversation summary",
+      "description": "A distinction between personal dislike and demanding that something cease to exist because one dislikes it.",
+      "text": null
+    },
+    {
+      "id": "2026-12-30-judging-without-story",
+      "date": "2026-12-30",
+      "title": "Judging Someone Without Knowing Their Story",
+      "collection": "Facebook writing",
+      "topics": [
+        "judgment",
+        "empathy",
+        "humanity"
+      ],
+      "status": "conversation summary",
+      "description": "A philosophical reflection on judging character without knowing the person or the full circumstances.",
+      "text": null
+    },
+    {
+      "id": "2026-12-30-ai-creativity-slop",
+      "date": "2026-12-30",
+      "title": "AI Creativity: Why Must Everything Be Slop?",
+      "collection": "Facebook writing",
+      "topics": [
+        "AI",
+        "creativity",
+        "gatekeeping"
+      ],
+      "status": "conversation summary",
+      "description": "A response to the claim that AI-assisted creative work has no value and only human-made work counts.",
+      "text": null
+    },
+    {
+      "id": "2026-12-30-free-thoughts-no-profit",
+      "date": "2026-12-30",
+      "title": "Free Thoughts Without the Need for Profit",
+      "collection": "Facebook writing",
+      "topics": [
+        "sharing",
+        "creativity",
+        "independence"
+      ],
+      "status": "user wording excerpt",
+      "description": "A reflection on sharing ideas freely without turning every act of expression into a business or monetized platform.",
+      "text": "My page is filled with stuff like this, I enjoy sharing, but a huge part of me does not want to “gain anything” from this sharing. So I keep it “hidden”/not as accesible like a website or a place of profit #freethoughts"
+    },
+    {
+      "id": "2026-12-31-super-bowl-color-theory",
+      "date": "2026-12-31",
+      "title": "Super Bowl Color Theory",
+      "collection": "Facebook writing",
+      "topics": [
+        "sports",
+        "pattern recognition",
+        "confirmation bias"
+      ],
+      "status": "conversation summary",
+      "description": "A proposed deep dive into color-based Super Bowl predictions, historical hits and misses, and the psychology of pattern recognition.",
+      "text": null
+    },
+    {
+      "id": "2026-12-31-bills-broncos-viewership",
+      "date": "2026-12-31",
+      "title": "Bills vs Broncos Viewership Comparison",
+      "collection": "Facebook writing",
+      "topics": [
+        "sports",
+        "media literacy",
+        "statistics"
+      ],
+      "status": "conversation summary",
+      "description": "A concise explanation distinguishing average audience from peak viewership and how statistics can frame engagement.",
+      "text": null
+    },
+    {
+      "id": "2026-08-09-notebook-01",
+      "date": "2026-08-09",
+      "title": "The Map Man",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-09-notebook-02",
+      "date": "2026-08-09",
+      "title": "I Have A Dream",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-09-notebook-03",
+      "date": "2026-08-09",
+      "title": "Fireflies",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-04",
+      "date": "2026-08-10",
+      "title": "The Value Of Time",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-05",
+      "date": "2026-08-10",
+      "title": "Life While Fleeting",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-06",
+      "date": "2026-08-10",
+      "title": "The Folly Of Our Minds",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-07",
+      "date": "2026-08-10",
+      "title": "A Life Free Of Unnecessary Worry",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-08",
+      "date": "2026-08-10",
+      "title": "I Abhor Labels",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-09",
+      "date": "2026-08-10",
+      "title": "To Defeat Death",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-10",
+      "date": "2026-08-10",
+      "title": "At The Root",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-11",
+      "date": "2026-08-10",
+      "title": "We Have “Forever”",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-12",
+      "date": "2026-08-10",
+      "title": "I Will Find Peace",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-13",
+      "date": "2026-08-10",
+      "title": "Directionless",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    },
+    {
+      "id": "2026-08-10-notebook-14",
+      "date": "2026-08-10",
+      "title": "To Judge Another’s Life",
+      "collection": "Notebook — Notes From an Open Mind",
+      "topics": [
+        "notebook",
+        "personal reflection"
+      ],
+      "status": "typed collection exists; transcription pending",
+      "description": "Entry listed in the typed notebook collection. The original text should be imported verbatim from the preserved document.",
+      "text": null
+    }
+  ]
+}
